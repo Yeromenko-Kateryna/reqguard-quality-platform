@@ -79,7 +79,7 @@ results are not claimed.
 - [Frontend contracts](tests/ui.test.mjs) check loading, stale state, readable validation errors, uncertain network outcomes, no automatic retries and text-node rendering.
 - These DOM-adapter checks are separate from real-browser E2E.
 - [API contracts](tests/test_analyses.py), [persistence unit tests](tests/test_persistence_unit.py) and [UI HTTP tests](tests/test_ui.py) provide additional Python test coverage. Source presence does not prove a fresh execution of every suite.
-- [Real-DB tests](tests/test_postgres_integration.py) and the [network/SQL smoke](scripts/rg04_network_sql_smoke.py) remain separate procedures with their existing ownership and execution restrictions.
+- [Real-DB tests](tests/test_postgres_integration.py) and the [network/SQL smoke](scripts/rg04_network_sql_smoke.py) are separate procedures. The ownership limits for standalone DB, Compose and smoke procedures are described under [Coverage and GitHub Actions evidence](#coverage-and-github-actions-evidence).
 
 ### Deterministic AI Quality
 
@@ -107,6 +107,8 @@ protection or production readiness.
 
 ## Actual Execution Evidence
 
+### H — historical presentation base
+
 Accepted post-merge GitHub Actions results on **2026-11-22**, all `push(main)`,
 attempt 1, at **`9606662a5e7c895d792794a43bf349f1d426446c`**:
 
@@ -116,23 +118,39 @@ attempt 1, at **`9606662a5e7c895d792794a43bf349f1d426446c`**:
 | Frontend DOM-adapter contracts | [Frontend 45019571836](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45019571836) | completed / success |
 | Deterministic offline evaluator | [Offline 45019571833](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45019571833) | completed / success |
 
-These are executions of that immutable merged revision, **not of this uncommitted
-README presentation candidate**. No test or CI run was performed for this edit.
-Successful workflow status is separate from detailed receipt inspection.
+### B — published documentation baseline
+
+Accepted records E-R09-017/018 bind three successful `push(main)` runs and
+five successful jobs, all attempt 1 on **2026-11-22**, to
+**`76164a0e71357cd6dbe9188294f899c155cbdb34`**.
+
+| Workflow | Execution | Recorded conclusion |
+|---|---|---|
+| Chromium → FastAPI → PostgreSQL | [RG-06D 45023788582](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788582) | completed / success |
+| Frontend DOM-adapter contracts | [Frontend 45023788547](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788547) | completed / success |
+| Deterministic offline evaluator | [Offline 45023788642](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788642) | completed / success |
+
+Accepted run metadata and corroborated strict gates support those B results.
+B primary receipt bytes remain `NOT_INSPECTED` in the accepted review.
+Availability of archived B artifacts after expiry is `UNKNOWN`.
+
+### P — separately retained execution receipts
 
 For an evidence walkthrough, follow the [traceability matrix](docs/portfolio/TRACEABILITY_MATRIX.md)
 to [P01 browser/HTTP/SQL receipts](docs/portfolio/EVIDENCE_INDEX.md#p01),
 [P02 frontend JUnit](docs/portfolio/EVIDENCE_INDEX.md#p02) and
 [P03 offline logs](docs/portfolio/EVIDENCE_INDEX.md#p03).
 Those detailed accepted post-merge records retain their original
-**`4640729a9662ef76922f6b22243edb41db65d486`** execution identities; historical D1
-records retain their older revisions. They are not relabelled as new run payloads.
+**`4640729a9662ef76922f6b22243edb41db65d486`** execution identities of 2026-11-21.
+Historical D1 records retain their older revisions. Each evidence tier applies
+to its own source revision.
 
 Artifacts can expire or require GitHub authentication. The index identifies
-owner-retained originals without promising private handoffs in a public clone.
-Known Playwright Git-metadata sanitization is not universal PII detection; raw
-pre-sanitization report bytes remain unavailable. Qualified Windows R2.3 manual
-evidence is separate from Ubuntu CI and the main README reproduction route.
+owner-retained P originals and their custody. Known Playwright Git-metadata
+sanitization has a scoped privacy acceptance. Raw pre-sanitization report bytes
+remain unavailable. The qualified Windows R2.3 manual demo has its own source
+and capture limitations. Hosted Ubuntu CI leaves literal reproduction of the
+main Windows guide **BLOCKED**.
 
 ---
 
@@ -187,11 +205,11 @@ see [published scope and historical evidence](#published-scope-local-rg-05-work-
 
 ## Documentation Provenance
 
-The preserved provenance below describes earlier guide revisions. The current
-presentation candidate is based on merged `9606662a5e7c895d792794a43bf349f1d426446c`.
-Its own future public-review identity is not yet established. The reproduction
-procedure below remains unchanged in order, commands, versions and STOP conditions;
-this editorial restructuring does not grant execution approval.
+PR #9 merged the portfolio documentation represented by published baseline B
+(`76164a0e71357cd6dbe9188294f899c155cbdb34`). `FORMAL_RELEASE = NOT_AUTHORIZED`.
+On 2026-12-01, this documentation delta was statically reviewed before publication;
+no CI or fresh runtime had been executed for it (`NOT_RUN`). Step 0 still requires
+an independent public review record for the exact revision before execution can be considered.
 
 **Documentation provenance (2026-11-01).** This guide was updated from accepted merge
 [`ca03b640bfaa5c8691efda620e993ed5a38242db`](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/commit/ca03b640bfaa5c8691efda620e993ed5a38242db);
@@ -222,16 +240,16 @@ Setup can download locked packages and the PostgreSQL image. Credentials below
 are synthetic local demo credentials.
 
 **Windows execution status (2026-11-01): `WINDOWS_REPRODUCTION = NOT_EXECUTED`.**
-This README-only correction used static verification. Fresh Windows setup,
-Docker/schema initialization, browser/HTTP/SQL verification, product tests, smoke,
-E2E, shutdown and offline setup/execution were **NOT RUN in this task**.
+The 2026-11-01 README correction used static verification. At that review, fresh
+Windows setup, Docker/schema initialization, browser/HTTP/SQL verification,
+product tests, smoke, E2E, shutdown and offline setup/execution were **NOT RUN**.
 Historical local tests, hosted Linux CI and accepted Codespace manual evidence
-below do not establish execution of this corrected Windows procedure.
+leave this Windows procedure unverified.
 
 **Open execution-safety dependencies: `RUNTIME_SAFETY_D_TO_J = OPEN`.**
-`README_DOCUMENTATION_CORRECTED != WINDOWS_RUNTIME_VERIFIED`. This candidate does
-not authorize execution. Before affected runtime steps, obtain independent
-disposition and explicit authorization; STOP if ownership or outcomes are uncertain.
+`README_DOCUMENTATION_CORRECTED != WINDOWS_RUNTIME_VERIFIED`. Execution requires
+independent disposition and explicit authorization. STOP if ownership or outcomes
+are uncertain.
 README-only changes do not repair these implementation/execution limitations:
 
 - **D — Root Compose:** fixed project, volume and ports; absence before startup and
@@ -720,7 +738,17 @@ environment bootstrap may need downloads.
 
 ## Coverage and GitHub Actions evidence
 
-The records below retain their original dates, source revisions and execution limits. For accepted post-merge results at the current presentation baseline, see [Actual Execution Evidence](#actual-execution-evidence).
+The records below retain their original dates, source revisions and execution
+limits. See [Actual Execution Evidence](#actual-execution-evidence) for the
+separate P, H and exact-B records. The listed Actions runs do not establish
+execution of a standalone product-Python suite or current all-suite coverage.
+
+Standalone DB integration, Compose and network/SQL smoke procedures do not
+inherit the hosted RG-06D ownership protections. A DSN, UUID or volume label
+alone grants no execution or cleanup authority. Any separately authorized local
+procedure requires independently established target identity and ownership,
+permitted operations, and a cleanup and recovery plan. Existing STOP conditions
+apply.
 
 PORT-01 local validation on 2026-10-25: the three product modules listed above
 returned **28 passed, 1 Starlette/httpx deprecation warning** under the existing
@@ -744,15 +772,16 @@ RG-README-02 revision; no Docker command was executed for the correction.
 | Browser E2E | [analyses.spec.ts](quality/browser/analyses.spec.ts), [CI harness](scripts/run_rg06d_ci.py), [workflow](.github/workflows/rg06d-e2e.yml) | Three Chromium scenarios: supported, invalid whitespace and unsupported; real UI/HTTP/SQL, SQL NULL, preserved input, sentinel and cleanup receipts. |
 | Offline rules / metrics | [dataset](tests/test_evaluation_dataset.py), [hard-fail](tests/test_evaluation_hard_fail.py), [metrics](tests/test_evaluation_metrics.py) | 297 expected cases; synthetic data, mechanical rules, aggregation and incomplete-evidence gates. |
 | Evidence integrity | [evidence tests](tests/test_evaluation_evidence.py) | 173 expected cases; Linux gate requires 171 passes and exactly two NTFS-only skips, plus real POSIX symlink passes. |
-| Fake execution | [provider](tests/test_evaluation_fake_provider.py), [execution](tests/test_evaluation_execution.py) | 101 expected passes; deterministic outputs, provenance, deadlines, cancellation, partial failure; exact identity gate. |
+| Fake execution | [provider](tests/test_evaluation_fake_provider.py), [execution](tests/test_evaluation_execution.py) | 101 expected passes. The exact-identity gate covers deterministic outputs, provenance, simulated deadlines, cooperative fake-provider cancellation and partial failure. |
 
 Accepted post-merge Linux CI (owner/RG-00 review evidence, 2026-11-01) at
 `ca03b640bfaa5c8691efda620e993ed5a38242db`:
 [RG-06D 41321279317](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/41321279317)
 and [RG-07C 41321279225](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/41321279225)
 succeeded. The accepted Chromium result is **3/3 PASS**, including unsupported SQL
-NULL persistence and targeted cleanup. No CI or runtime was executed for this
-README correction; accepted Linux results do not verify this Windows procedure.
+NULL persistence and targeted cleanup. The 2026-11-01 correction had no associated
+CI or runtime execution. Accepted Linux results leave this Windows procedure
+unverified.
 
 Historical run metadata and job/step conclusions were verified read-only through the
 GitHub API on **2026-10-27**. Both runs are completed/success, push to `main`,
@@ -822,7 +851,10 @@ inputs/evidence. They do not establish live-model reasoning, semantic correctnes
 or completeness, authentic human annotations, comprehensive Unicode conformance or
 production AI safety. Missing assessment/provenance must not become a passing
 quality verdict. The offline fake provider is distinct from the product's single
-authored fixture. No model key or paid call is needed.
+authored fixture. Deadline and cancellation checks exercise cooperative fake
+execution, including simulated time. They provide no assurance of hard
+termination, live-provider cancellation or measured live-provider latency.
+No model key or paid call is needed.
 
 ---
 

@@ -1,8 +1,16 @@
 # Portfolio execution evidence — accepted post-merge index
 
-Documentation candidate prepared 21 November 2026; not published. Source reference
-`4640729a9662ef76922f6b22243edb41db65d486`, tree `92b592c05753f839a390dd0bfeedbf6916a210a7`. The evidence is accepted historical execution,
-not newly run tests or a statement about current remote main/resources. Follow the
+PR #9 merged the portfolio documentation represented by published baseline B,
+`76164a0e71357cd6dbe9188294f899c155cbdb34`. The [B runs](../../README.md#b--published-documentation-baseline)
+on 2026-11-22 have accepted metadata and corroborated strict gates. B primary
+receipt bytes are `NOT_INSPECTED`. Archived artifact availability after expiry
+is `UNKNOWN`. H (`9606662a5e7c895d792794a43bf349f1d426446c`) is the historical
+presentation base with its own 2026-11-22 runs. At the 2026-12-01 pre-publication
+static review of this documentation delta, CI and fresh runtime were `NOT_RUN`.
+
+P01–P03 are historical execution records from 2026-11-21 at P
+(`4640729a9662ef76922f6b22243edb41db65d486`, tree
+`92b592c05753f839a390dd0bfeedbf6916a210a7`). Follow the
 [requirements/risk matrix](TRACEABILITY_MATRIX.md) for the tests behind each claim.
 
 <a id="accepted-post-merge-evidence"></a>
@@ -95,11 +103,11 @@ the owner, verify its SHA-256/manifest, then use:
 - `E2E-HTTP-SQL-CLEANUP.md`, `AUTOMATIC-POSTMERGE-CI.md` and `PLAYWRIGHT-PRIVACY-VERIFICATION.md`: accepted review interpretations, distinguishable from primary receipts.
 - `primary/logs/44945635146/` and `primary/LOG-PROVENANCE.json`: retained evaluator log evidence; selected log derivatives have explicit original/review hashes and redaction notes. They are not asserted to be unmodified raw logs.
 
-These paths are archive-relative locators, not public filesystem paths or links to
-files claimed to be present in this candidate. No raw private evidence is embedded
-in these documents. Checksums establish byte integrity, not independent capture
-authenticity. Links below in the historical D1 material keep their historical
-availability statements; none is a new assurance of current hosted retention.
+These paths are archive-relative locators for the private P handoff. No raw
+private evidence is embedded in these documents. Checksums establish byte
+integrity within the recorded custody. Independent capture authenticity requires
+separate evidence. Links below in the historical D1 material keep their historical
+availability statements. Availability of hosted copies after expiry is `UNKNOWN`.
 
 <a id="current-limits"></a>
 ## Current platform, security and release limits
@@ -113,6 +121,16 @@ Windows R2.3 is separate qualified manual evidence at
 conversation-captured, not independently captured SQL stdout; original API JSON is
 missing. Do not relabel it automated E2E, CI or literal reproduction of accepted main.
 
+Standalone DB integration, Compose and network/SQL smoke procedures do not
+inherit hosted RG-06D ownership protections. A DSN, UUID or volume label alone
+provides no execution authority. Separately authorized local operations require
+independently established target identity and ownership, permitted operations,
+and a cleanup and recovery plan.
+
+The P03 cancellation and deadline coverage is cooperative fake execution,
+including simulated time. Live-provider latency, cancellation and hard
+termination remain unverified.
+
 RG05=BLOCKED; G05=DEFERRED BY OWNER / NOT SATISFIED;
 PRELAUNCH_DECISION=REFUSE; STAGE_B=NOT_AUTHORIZED; RELEASE=NOT_AUTHORIZED.
 Runtime safety D–J and public-review provenance remain open. No Portfolio V1 release,
@@ -124,7 +142,7 @@ acceptance is claimed. This is evidence navigation, not a replacement runbook.
 The original 18 November candidate follows unchanged, including its old review
 labels, executions, hashes and time-specific access observations. Its a4e74599…
 source reference and Windows evidence are separate from P01–P03, not updated by
-substituting newer commit IDs. Current candidate and limits are stated above.
+substituting newer commit IDs. Published baseline provenance and current limits are stated above.
 
 # Portfolio MVP execution evidence index
 

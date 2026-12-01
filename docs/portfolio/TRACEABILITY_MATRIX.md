@@ -1,14 +1,20 @@
 # Portfolio evidence — accepted post-merge coverage
 
-Documentation candidate prepared 21 November 2026. Source reference: commit
-`4640729a9662ef76922f6b22243edb41db65d486`, tree `92b592c05753f839a390dd0bfeedbf6916a210a7`. These portfolio files are local documentation
-candidates, not claimed to be present in that historical commit. No publication
-or Portfolio V1 release is authorized.
+PR #9 merged the portfolio documentation represented by published baseline B,
+`76164a0e71357cd6dbe9188294f899c155cbdb34`. The [B runs](../../README.md#b--published-documentation-baseline)
+on 2026-11-22 have accepted metadata and corroborated strict gates. B primary
+receipt bytes are `NOT_INSPECTED`. H
+(`9606662a5e7c895d792794a43bf349f1d426446c`) is the historical presentation base
+with separate 2026-11-22 runs. At the 2026-12-01 pre-publication static review
+of this documentation delta, CI and fresh runtime were `NOT_RUN`. Publication
+requires separate owner authorization; Portfolio V1 release remains unauthorized.
 
-Start with the [execution evidence index](EVIDENCE_INDEX.md#accepted-post-merge-evidence).
-This table links existing requirement/risk aliases to tests and **accepted historical
-execution**, not new runs. The unchanged D1 matrix below retains its older source
-and execution identities. The PM labels only identify documentation entries.
+The table maps existing requirement/risk aliases to tests and [accepted historical
+execution at P](EVIDENCE_INDEX.md#accepted-post-merge-evidence) on 2026-11-21 at
+`4640729a9662ef76922f6b22243edb41db65d486`, tree
+`92b592c05753f839a390dd0bfeedbf6916a210a7`. The unchanged D1 matrix below
+retains its older source and execution identities. The PM labels only identify
+documentation entries.
 
 | Requirement / risk | Test at accepted post-merge source | Accepted execution and receipt path | Verified boundary |
 |---|---|---|---|
@@ -23,7 +29,11 @@ Windows main-guide literal reproduction remains **BLOCKED**. The separately acce
 R2.3 manual demo is qualified evidence at a different commit, not Ubuntu CI or
 main-guide reproduction. Privacy acceptance covers known Playwright Git metadata
 structures and inspected uploaded files; it is not universal PII detection.
-See [access and remaining limits](EVIDENCE_INDEX.md#current-limits).
+The hosted RG-06D cleanup evidence applies to its own harness and scope.
+Standalone DB integration, Compose and smoke procedures require separate
+ownership and execution review. The frontend DOM-adapter results and offline
+evaluator jobs do not establish standalone product-Python suite execution or
+current all-suite coverage. See [access and remaining limits](EVIDENCE_INDEX.md#current-limits).
 
 ## Historical D1 matrix — retained verbatim
 
