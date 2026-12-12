@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 800 280" role="img" aria-labelledby="title desc">
+  <title id="title">ReqGuard Quality Platform — System Integration and AI Quality</title>
+  <desc id="desc">Kateryna Yeromenko's QA portfolio case study. UI and API testing, system integration, database validation and deterministic AI evaluation.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E1F3E7"/>
+      <stop offset="100%" stop-color="#C5D8F3"/>
+    </linearGradient>
+    <clipPath id="corners"><rect width="800" height="280" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="800" height="280" fill="url(#background)"/>
+    <path d="M555 0H800V280H455Z" fill="#344B5E"/>
+    <g font-family="Arial, Liberation Sans, sans-serif" fill="#233B50">
+      <rect x="34" y="32" width="62" height="6" rx="3" fill="#648F8C"/>
+      <text x="34" y="62" font-size="11" letter-spacing="2.6" font-weight="600">SOFTWARE QUALITY PORTFOLIO</text>
+      <text x="30" y="117" font-size="46" font-weight="700" letter-spacing="-1.2">ReqGuard</text>
+      <text x="30" y="164" font-size="40" font-weight="700" letter-spacing="-1.2">Quality Platform</text>
+      <text x="34" y="201" font-size="20" font-weight="600">System Integration &amp; AI Quality</text>
+      <text x="34" y="231" font-size="12.5">Kateryna Yeromenko · QA Portfolio</text>
+    </g>
+    <g font-family="Arial, Liberation Sans, sans-serif">
+      <g fill="#BBD5CD">
+        <rect x="560" y="38" width="5" height="34" rx="2.5"/><rect x="560" y="95" width="5" height="34" rx="2.5"/>
+        <rect x="560" y="152" width="5" height="34" rx="2.5"/><rect x="560" y="209" width="5" height="34" rx="2.5"/>
+      </g>
+      <g fill="#BBD5CD" font-size="11" font-weight="600">
+        <text x="578" y="59">01</text><text x="578" y="116">02</text><text x="578" y="173">03</text><text x="578" y="230">04</text>
+      </g>
+      <g fill="#F1F6FA" font-size="14" font-weight="500">
+        <text x="603" y="59">UI &amp; API Testing</text><text x="603" y="116">System Integration</text><text x="603" y="173">Database Validation</text><text x="603" y="230">AI Evaluation</text>
+      </g>
+    </g>
+  </g>
+</svg>
