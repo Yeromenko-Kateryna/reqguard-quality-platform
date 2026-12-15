@@ -65,6 +65,8 @@ On 22 November 2026, three hosted GitHub Actions runs and five jobs completed su
 | Frontend DOM contracts | [RG-UI](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788547) | Success |
 | Offline AI evaluation | [RG-07C](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788642) | Success |
 
+**Evidence access note (15 December 2026):** The three linked historical GitHub Actions run pages displayed “Page not found” during authenticated browser checks. Authenticated GitHub REST still returned all three run records and five job records for the exact revision identified above. No artifacts were listed, and log availability was not established. The links remain historical references; direct browser access is not guaranteed.
+
 These conclusions are supported by accepted run metadata and corroborated strict gates. Primary B receipt bytes were not inspected in the accepted review; availability of archived B artifacts is unknown.
 
 ### P — separately retained execution receipts
